@@ -1,0 +1,12 @@
+packages:
+  "framer-motion": "Smooth cinematic page transitions and scroll-triggered animations"
+  "@hookform/resolvers": "Zod validation for the contact form"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes safely"
+
+images: []
+
+notes:
+  - This is a static frontend-only site for a luxury wedding photography studio.
+  - All content is hardcoded and uses Unsplash images for photography assets.
+  - Form submissions are simulated with a toast notification.

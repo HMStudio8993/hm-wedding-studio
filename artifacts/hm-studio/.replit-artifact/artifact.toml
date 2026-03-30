@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "HM Studio - Wedding Photography"
+version = "1.0.0"
+id = "artifacts/hm-studio"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 25686
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/hm-studio run dev"
+
+[services.env]
+PORT = "25686"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/hm-studio", "run", "build"]
+publicDir = "artifacts/hm-studio/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
